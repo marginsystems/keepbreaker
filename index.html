@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Bring down a sea castle stone by stone with a warship's cannon." />
+    <title>Keepbreaker</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%23e0a050'/></svg>" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body data-state="loading">
+    <canvas id="game" aria-label="Keepbreaker" tabindex="0"></canvas>
+    <div id="loading">
+      <h1>Keepbreaker</h1>
+      <div class="bar"><i id="progress"></i></div>
+      <p id="status" role="status">Loading the guns</p>
+    </div>
+    <section id="title">
+      <h1>Keepbreaker</h1>
+      <p class="lead">Bring the sea castle down, stone by stone.</p>
+      <ul>
+        <li>Topple the keep, the bridge and the gate tower. Break one side low down and a tower falls that way.</li>
+        <li><b class="powder">Powder stores</b> tear open the wall behind them.</li>
+        <li><b class="battery">Enemy guns</b> fire back. Click their fireballs out of the sky or silence the guns.</li>
+      </ul>
+      <div class="row">
+        <button id="play" class="main" type="button">Open fire</button>
+        <button id="free" type="button">Free fire</button>
+      </div>
+      <p class="keys"><kbd>Click</kbd> fire <kbd>Right click</kbd> or <kbd>E</kbd> bomb <kbd>A</kbd><kbd>D</kbd> move <kbd>W</kbd><kbd>S</kbd> zoom <kbd>L</kbd> show load <kbd>M</kbd> sound</p>
+    </section>
+    <header id="hud">
+      <div id="goals"></div>
+      <div id="score"></div>
+      <nav>
+        <button id="strain" type="button">Load (L)</button>
+        <button id="again" type="button">Restart (R)</button>
+        <button id="sound" type="button" aria-pressed="false">Sound off</button>
+      </nav>
+    </header>
+    <div id="tags"></div>
+    <div id="stores">
+      <div><b id="shot"></b><span>shot</span></div>
+      <div class="bomb"><b id="bombs"></b><span>bombs <kbd>E</kbd></span></div>
+      <div class="hull"><b id="hull"></b><span>hull</span></div>
+    </div>
+    <div id="calls" aria-live="polite"></div>
+    <div id="mark" hidden></div>
+    <p id="hint"></p>
+    <section id="end">
+      <h2 id="verdict"></h2>
+      <p id="stars"></p>
+      <p id="result"></p>
+      <div class="row">
+        <button id="retry" class="main" type="button">Fire again</button>
+        <button id="more" type="button">Keep firing</button>
+      </div>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

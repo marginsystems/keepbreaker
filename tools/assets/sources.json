@@ -1,0 +1,99 @@
+{
+  "sky": {
+    "asset": "table_mountain_2_puresky",
+    "azimuth": 150,
+    "elevation": 15,
+    "sky": 0.8,
+    "tint": [
+      0.94,
+      0.98,
+      1.08
+    ],
+    "sun": [
+      1.0,
+      0.66,
+      0.4
+    ],
+    "strength": 8.0
+  },
+  "surfaces": {
+    "stone": {
+      "asset": "rock_08",
+      "size": "2k"
+    },
+    "broken": {
+      "asset": "rock_boulder_cracked",
+      "size": "1k"
+    },
+    "slate": {
+      "asset": "roof_slates_03",
+      "size": "2k"
+    },
+    "wood": {
+      "asset": "rough_wood",
+      "size": "1k"
+    },
+    "strata": {
+      "asset": "cliff_side",
+      "size": "2k"
+    },
+    "turf": {
+      "asset": "aerial_grass_rock",
+      "size": "2k"
+    },
+    "timber": {
+      "asset": "weathered_planks",
+      "size": "2k"
+    },
+    "grit": {
+      "asset": "rubble",
+      "size": "1k"
+    }
+  },
+  "models": {
+    "cannon": {
+      "asset": "cannon_01",
+      "size": "2k",
+      "parts": [
+        "barrel",
+        "frame",
+        "pusherblock",
+        "wheel"
+      ]
+    },
+    "bluff": {
+      "asset": "namaqualand_cliff_02",
+      "size": "2k",
+      "raw": true
+    },
+    "warship": {
+      "asset": "dutch_ship_large_01",
+      "size": "2k",
+      "alpha": {
+        "sails": "sails_alpha"
+      }
+    },
+    "face": {
+      "asset": "rock_face_01",
+      "size": "2k",
+      "keep": 0.3
+    },
+    "crag": {
+      "asset": "rock_face_02",
+      "size": "2k",
+      "keep": 0.2
+    },
+    "ship": {
+      "asset": "dutch_ship_medium",
+      "size": "1k",
+      "alpha": {
+        "sails": "sails_alpha"
+      }
+    },
+    "barrel": {
+      "asset": "wine_barrel_01",
+      "size": "1k",
+      "keep": 0.4
+    }
+  }
+}

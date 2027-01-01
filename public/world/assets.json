@@ -1,0 +1,206 @@
+{
+ "surfaces": {
+  "grit": {
+   "asset": "rubble",
+   "source": "https://polyhaven.com/a/rubble",
+   "authors": [
+    "Amal Kumar"
+   ],
+   "metres": 2.0,
+   "pixels": 1024,
+   "average": [
+    0.3564,
+    0.2902,
+    0.2466
+   ]
+  },
+  "timber": {
+   "asset": "weathered_planks",
+   "source": "https://polyhaven.com/a/weathered_planks",
+   "authors": [
+    "Dario Barresi",
+    "Dimitrios Savva"
+   ],
+   "metres": 2.0,
+   "pixels": 2048,
+   "average": [
+    0.0809,
+    0.0574,
+    0.0436
+   ]
+  },
+  "turf": {
+   "asset": "aerial_grass_rock",
+   "source": "https://polyhaven.com/a/aerial_grass_rock",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "metres": 15.0,
+   "pixels": 2048,
+   "average": [
+    0.1691,
+    0.1212,
+    0.0251
+   ]
+  },
+  "stone": {
+   "asset": "rock_08",
+   "source": "https://polyhaven.com/a/rock_08",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "metres": 1.5,
+   "pixels": 2048,
+   "average": [
+    0.2733,
+    0.2056,
+    0.1319
+   ]
+  },
+  "broken": {
+   "asset": "rock_boulder_cracked",
+   "source": "https://polyhaven.com/a/rock_boulder_cracked",
+   "authors": [
+    "Dario Barresi",
+    "Dimitrios Savva"
+   ],
+   "metres": 1.39,
+   "pixels": 1024,
+   "average": [
+    0.5087,
+    0.3044,
+    0.1665
+   ]
+  },
+  "slate": {
+   "asset": "roof_slates_03",
+   "source": "https://polyhaven.com/a/roof_slates_03",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "metres": 3.0,
+   "pixels": 2048,
+   "average": [
+    0.1673,
+    0.1606,
+    0.1412
+   ]
+  },
+  "wood": {
+   "asset": "rough_wood",
+   "source": "https://polyhaven.com/a/rough_wood",
+   "authors": [
+    "Rob Tuytel"
+   ],
+   "metres": 0.5,
+   "pixels": 1024,
+   "average": [
+    0.149,
+    0.1247,
+    0.0981
+   ]
+  },
+  "strata": {
+   "asset": "cliff_side",
+   "source": "https://polyhaven.com/a/cliff_side",
+   "authors": [
+    "James Ray Cock",
+    "Jenelle van Heerden",
+    "Dario Barresi"
+   ],
+   "metres": 1.83,
+   "pixels": 2048,
+   "average": [
+    0.2105,
+    0.0902,
+    0.0331
+   ]
+  },
+  "scan": {
+   "asset": "namaqualand_cliff_02",
+   "source": "https://polyhaven.com/a/namaqualand_cliff_02",
+   "authors": [
+    "Dario Barresi",
+    "Rico Cilliers"
+   ],
+   "pixels": 2048,
+   "note": "cut into a strip by tools/assets/scan.py and bent around each rock"
+  }
+ },
+ "models": {
+  "face": {
+   "asset": "rock_face_01",
+   "source": "https://polyhaven.com/a/rock_face_01",
+   "authors": [
+    "Dario Barresi"
+   ],
+   "trianglesBefore": 20174,
+   "triangles": 6051,
+   "bytes": 3216372
+  },
+  "crag": {
+   "asset": "rock_face_02",
+   "source": "https://polyhaven.com/a/rock_face_02",
+   "authors": [
+    "Dario Barresi",
+    "Rico Cilliers"
+   ],
+   "trianglesBefore": 29566,
+   "triangles": 5912,
+   "bytes": 3469772
+  },
+  "barrel": {
+   "asset": "wine_barrel_01",
+   "source": "https://polyhaven.com/a/wine_barrel_01",
+   "authors": [
+    "James Ray Cock"
+   ],
+   "trianglesBefore": 10820,
+   "triangles": 4362,
+   "bytes": 495028
+  },
+  "ship": {
+   "asset": "dutch_ship_medium",
+   "source": "https://polyhaven.com/a/dutch_ship_medium",
+   "authors": [
+    "James Ray Cock",
+    "Rico Cilliers",
+    "Nicol\u00f2 Zubbini"
+   ],
+   "trianglesBefore": 69162,
+   "triangles": 69162,
+   "bytes": 2834572
+  },
+  "cannon": {
+   "asset": "cannon_01",
+   "source": "https://polyhaven.com/a/cannon_01",
+   "authors": [
+    "Yann Kervran",
+    "James Ray Cock"
+   ],
+   "trianglesBefore": 41444,
+   "triangles": 39140,
+   "bytes": 2812680
+  },
+  "warship": {
+   "asset": "dutch_ship_large_01",
+   "source": "https://polyhaven.com/a/dutch_ship_large_01",
+   "authors": [
+    "James Ray Cock",
+    "Rico Cilliers",
+    "Nicol\u00f2 Zubbini"
+   ],
+   "trianglesBefore": 110616,
+   "triangles": 110616,
+   "bytes": 9405560
+  }
+ },
+ "sky": {
+  "asset": "table_mountain_2_puresky",
+  "source": "https://polyhaven.com/a/table_mountain_2_puresky",
+  "authors": [
+   "Greg Zaal",
+   "Jarod Guest"
+  ]
+ }
+}

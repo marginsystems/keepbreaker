@@ -1,0 +1,36 @@
+{
+ "origin": [
+  -22,
+  0.8,
+  -22
+ ],
+ "spacing": [
+  2.5,
+  2.5,
+  2.5
+ ],
+ "counts": [
+  34,
+  24,
+  24
+ ],
+ "stamp": "9c05ecf8",
+ "atlas": 1024,
+ "stones": 3201,
+ "directions": [
+  "+x",
+  "-x",
+  "+y",
+  "-y",
+  "+z",
+  "-z"
+ ],
+ "states": [
+  "standing",
+  "fallen"
+ ],
+ "encoding": "sqrt(light / scale)",
+ "range": 0.45365,
+ "scale": 0.45932,
+ "open": 0.25602
+}
